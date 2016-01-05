@@ -3,5 +3,5 @@ Welcome to the taciturn-sniffle wiki!
 ## todo
 - [x] Install Jekyll
 - [ ] Google Analytics
-- [ ] Enable MathJax
+- [x] Enable MathJax
 - [ ] automation of update
